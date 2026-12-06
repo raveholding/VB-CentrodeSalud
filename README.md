@@ -54,3 +54,9 @@ cd fuente && VB_MED=1 python3 build.py barber <destino>/index.html
 
 ## V27.49 · Productos sin foto con ícono
 - En Vender, los productos que no tienen foto muestran un **ícono del producto sobre un color suave** (🧉 yerba, 🍷 vino, ⌚ reloj, 🧢 gorra…) en lugar del carrito gris. Si no hay ícono para ese producto, va la inicial. Es sólo visual: no cambia los datos.
+
+## V27.64 · estética final de Vincular Business (06/12/2026)
+- Diseño negro y naranja como el Punto de Venta gratis y AlmacenRAVE; Configuración con secciones a la izquierda y filas con interruptores.
+- **Funciones que se prenden y apagan** (Configuración → Funciones): cobros digitales, recargos y descuentos por medio de pago, fiado y cuenta corriente y huella.
+- Plan VB Crecer; el asistente de voz e IA queda para VB Total.
+- Se aplica con `python3 <AlmacenRAVE>/tools/demos/vb_final.py mayorista index.html` (idempotente).
