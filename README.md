@@ -60,3 +60,9 @@ cd fuente && VB_MED=1 python3 build.py barber <destino>/index.html
 - **Funciones que se prenden y apagan** (Configuración → Funciones): cobros digitales, recargos y descuentos por medio de pago, fiado y cuenta corriente y huella.
 - Plan VB Crecer; el asistente de voz e IA queda para VB Total.
 - Se aplica con `python3 <AlmacenRAVE>/tools/demos/vb_final.py mayorista index.html` (idempotente).
+
+## Mejoras de Vincular Business (24/12/2026)
+- Al marcar un artículo (toque, buscador o lector) el sistema pasa **siempre directo a la cantidad**; con Enter vuelve al buscador. En el celular aparece la barra de cantidad con − y +.
+- Menú lateral que se pliega solo o queda fijo, y barra superior con botones parejos. No cambia funciones ni datos.
+- Es una capa al final de `index.html` (`<script id="vb-mejoras">`). **Después de cada armado** hay que volver a aplicarla: `python3 <AlmacenRAVE>/tools/mejoras/inyectar.py index.html --sin-barra` (repetible).
+- Corregido: el cartel «Caja abierta · Operativo» se duplicaba en cada pantalla y la página se volvía cada vez más lenta.
